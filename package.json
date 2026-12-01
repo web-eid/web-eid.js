@@ -1,6 +1,6 @@
 {
   "name": "@web-eid/web-eid-library",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "",
   "scripts": {
     "lint": "eslint",
@@ -98,6 +98,10 @@
   "overrides": {
     "@istanbuljs/load-nyc-config": {
       "js-yaml": "3.15.2"
+    },
+    "glob": "^14.0.7",
+    "test-exclude": {
+      "minimatch": "^11.0.10"
     }
   }
 }
