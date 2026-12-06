@@ -12,7 +12,7 @@ export function AppContextProvider({ children }: { children: React.ReactNode }) 
   const { checkAuth } = useAuth()
 
   useCallOnce(() => { checkAuth(dispatch) })
-  
+
   return (
     <AppContext.Provider value={{ state, dispatch }}>
       {children}

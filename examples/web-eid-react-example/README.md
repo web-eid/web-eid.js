@@ -1,6 +1,6 @@
-# React + TypeScript + Vite
+# Web eID React example
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This example project demonstrates how to integrate Web eID with a modern React application.
 
 ## Development server
 
@@ -80,7 +80,7 @@ Obtain the external URL from the Forwarding section (e.g., 087a444b5747.ngrok-fr
     allowedHosts: [
       "087a444b5747.ngrok-free.app"
     ]
-  }          
+  }
 ```
 Start the app with
 ```shell

@@ -5,6 +5,7 @@ SPDX-License-Identifier: MIT
 .actions {
   display: flex;
   gap: 1rem;
+  margin-left: 1rem;
 
   .language {
     display: flex;

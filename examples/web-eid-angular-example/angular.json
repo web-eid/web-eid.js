@@ -56,10 +56,10 @@
           "defaultConfiguration": "production"
         },
         "serve": {
+          "builder": "@angular/build:dev-server",
           "options": {
             "allowedHosts": ["localhost"]
           },
-          "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
               "buildTarget": "web-eid-angular-example:build:production"

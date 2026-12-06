@@ -27,15 +27,13 @@ function Header() {
     <header className="container">
       <nav className="
         navbar navbar-expand-lg navbar-light bg-light
-        px-2 d-flex flex-nowrap overflow-hidden justify-content-between
+        px-3 d-flex flex-nowrap overflow-hidden justify-content-between
       ">
         <NavLink to="/" aria-label="Homepage" end>
           <img className="logo" alt="eID logo" src="site_logo.png" />
         </NavLink>
 
         <div className="actions">
-          <div className="vr mx-1"></div>
-
           <div className="language">
               <label htmlFor="language">Web eID language:</label>
               <select

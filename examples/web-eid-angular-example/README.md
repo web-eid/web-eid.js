@@ -1,6 +1,6 @@
-# WebEidAngularExample
+# Web eID Angular example
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.7.
+This example project demonstrates how to integrate Web eID with a modern Angular application.
 
 ## Development server
 
@@ -80,7 +80,7 @@ Obtain the external URL from the Forwarding section (e.g., 087a444b5747.ngrok-fr
             "allowedHosts": ["087a444b5747.ngrok-free.app"]
           },
 ```
-Start the app with 
+Start the app with
 ```shell
 ./node_modules/.bin/ng serve
 ```

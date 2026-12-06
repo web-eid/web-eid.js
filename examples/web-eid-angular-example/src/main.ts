@@ -7,7 +7,7 @@ import initServerMock from './mocks/server-mock-setup';
 
 (async () => {
   await initServerMock();
-  
+
   bootstrapApplication(AppComponent, appConfig)
     .catch((err) => console.error(err));
 })();
