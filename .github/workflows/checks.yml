@@ -10,4 +10,4 @@ permissions:
   contents: read
 jobs:
   checks:
-    uses: web-eid/.github/.github/workflows/checks.yml@be4c03c185155981cb17d5c5d12dfca3334fd131 # main
+    uses: web-eid/.github/.github/workflows/checks.yml@13ef1f942e352aa6a73f21a0c119c1f7729ce2d0 # main
